@@ -35,7 +35,9 @@ public class Conexion {
 
         try {
             // 192.168.1.31
-            conexion = DriverManager.getConnection("jdbc:mysql://10.11.199.64:3306/musica_db?user=root&password=mysql_123");
+            // "jdbc:mysql://sql.freedb.tech:3306/freedb_prueba_dam_fj?user=freedb_fjavierodrigo_prueba&password=%25vMuAN*rA@Evy2F";
+            // "jdbc:mysql://10.11.199.64:3306/musica_db?user=root&password=mysql_123"
+            conexion = DriverManager.getConnection("jdbc:mysql://sql.freedb.tech:3306/freedb_prueba_dam_fj?user=freedb_fjavierodrigo_prueba&password=%25vMuAN*rA@Evy2F");
 
         } catch (SQLException ex) {
             System.err.println("Error al conectar: " + ex);
